@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Topics Marks AI</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <h2>🎓 Topics Marks AI</h2>
+
+        <hr style="color:floralwhite 2px solid;">
+
+        <ul>
+
+            <li data-page="home"
+                onclick="showPage('home')"
+                class="active">
+                <i class="fas fa-home"></i>
+                Home
+            </li>
+
+            <li data-page="topics"
+                onclick="showPage('topics')">
+                <i class="fas fa-list-check"></i>
+                Topics
+            </li>
+
+            <li data-page="results"
+                onclick="showPage('results')">
+                <i class="fas fa-chart-line"></i>
+                Results
+            </li>
+
+            <li data-page="analysis"
+                onclick="showPage('analysis')">
+                <i class="fas fa-chart-pie"></i>
+                Analysis
+            </li>
+
+        </ul>
+
+    </div>
+
+    <div class="main">
+
+        <div id="home" class="page active-page">
+
+            <h1>
+                <i class="fas fa-brain"></i>
+                AI & ML Topics Based Exam Mark Prediction System
+            </h1>
+
+            <p>
+                Select topics and predict your marks instantly
+            </p>
+
+            <img src="{{ url_for('static', filename='images3.jpg.jpeg') }}" class="home-page">
+
+            <button onclick="showPage('topics')">
+                Get Started
+            </button>
+
+        </div>
+
+        <div id="topics" class="page">
+
+            <h2>Select Topics</h2>
+
+            {% if error %}
+                <p class="error">{{ error }}</p>
+            {% endif %}
+
+            <form action="/predict" method="POST">
+
+                <div class="grid">
+
+                    {% for topic in topics %}
+
+                    <label>
+
+                        <input type="checkbox"
+                               name="selected_topics"
+                               value="{{ topic }}">
+
+                        {{ topic }}
+
+                    </label>
+
+                    {% endfor %}
+
+                </div>
+
+                <button type="submit">
+                    Predict Marks
+                </button>
+
+            </form>
+
+        </div>
+
+        <div id="results" class="page">
+
+            <h2>Prediction Result</h2>
+
+            {% if prediction is not none %}
+
+                <div class="result-box">
+
+                    <h3>Your Predicted Marks</h3>
+
+                    <p>{{ prediction }} / 100</p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Topic Wise Marks</h3>
+
+                    <ul class="my-list">
+
+                        {% for topic, mark in topic_marks.items() %}
+
+                            <li>
+                                {{ topic }} : {{ mark }}
+                            </li>
+
+                        {% endfor %}
+
+                    </ul>
+
+                </div>
+
+                <button onclick="showPage('analysis')">
+                    View Analysis
+                </button>
+
+            {% else %}
+
+                <p>No prediction available</p>
+
+            {% endif %}
+
+        </div>
+
+        <div id="analysis" class="page">
+
+            <h2>Analysis & Insights</h2>
+
+            <canvas id="myChart"></canvas>
+
+            <div class="card">
+
+                <h3>Important Topics</h3>
+
+                <ul class="my-list">
+
+                    {% for topic, mark in topic_marks.items() %}
+
+                        {% if mark >= 12 %}
+
+                            <li>
+                                🔥 {{ topic }} (High Weightage)
+                            </li>
+
+                        {% else %}
+
+                            <li>{{ topic }}</li>
+
+                        {% endif %}
+
+                    {% endfor %}
+
+                </ul>
+
+            </div>
+            <button onclick="showPage('home')">
+                    Back to home
+                </button>
+
+            <script id="chart-data"
+                    type="application/json">
+
+                {{ topic_marks | default({}) | tojson }}
+
+            </script>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

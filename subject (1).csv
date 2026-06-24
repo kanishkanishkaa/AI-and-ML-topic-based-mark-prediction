@@ -1,0 +1,115 @@
+Topic,Marks
+Introduction to AI,2
+History of AI,2
+Applications of AI,5
+Types of AI,5
+Intelligent Agents,8
+AI Problem Solving,10
+Search Techniques,10
+Uninformed Search,8
+Informed Search,10
+Breadth First Search,5
+Depth First Search,5
+Hill Climbing,8
+A Star Algorithm,10
+Constraint Satisfaction Problem,10
+Knowledge Representation,10
+Expert Systems,8
+Fuzzy Logic,10
+Genetic Algorithm,10
+Natural Language Processing,15
+Computer Vision,15
+Robotics,10
+Machine Learning Introduction,5
+Types of Machine Learning,8
+Supervised Learning,10
+Unsupervised Learning,10
+Reinforcement Learning,15
+Classification,8
+Regression,8
+Clustering,10
+Association Rule Mining,8
+Data Preprocessing,10
+Feature Engineering,10
+Feature Selection,8
+Dimensionality Reduction,10
+PCA,10
+Linear Regression,10
+Multiple Linear Regression,10
+Logistic Regression,10
+Polynomial Regression,8
+Decision Tree,10
+Random Forest,15
+Naive Bayes,10
+K Nearest Neighbor,10
+Support Vector Machine,15
+Ensemble Learning,10
+Bagging,8
+Boosting,10
+AdaBoost,10
+Gradient Boosting,15
+XGBoost,15
+Confusion Matrix,5
+Accuracy Metrics,5
+Precision and Recall,5
+F1 Score,5
+Cross Validation,8
+Overfitting,10
+Underfitting,8
+Bias and Variance,10
+Hyperparameter Tuning,10
+Model Evaluation,8
+Neural Network Basics,15
+Artificial Neural Network,15
+Perceptron,10
+Activation Function,10
+Backpropagation,15
+Deep Learning,15
+CNN,15
+RNN,15
+LSTM,15
+GAN,15
+Transfer Learning,10
+TensorFlow Basics,10
+PyTorch Basics,10
+Data Mining,8
+Big Data Analytics,8
+Recommendation Systems,10
+Time Series Analysis,10
+Sentiment Analysis,10
+Speech Recognition,10
+Image Processing,10
+Object Detection,15
+Face Recognition,10
+Chatbots,8
+Virtual Assistants,8
+Ethics in AI,5
+Explainable AI,8
+AI in Healthcare,5
+AI in Agriculture,5
+AI in Finance,5
+AI in Education,5
+Cloud AI Services,5
+IoT and AI,8
+Edge AI,8
+AutoML,10
+Semi Supervised Learning,10
+Self Supervised Learning,10
+Q Learning,15
+Markov Decision Process,10
+Deep Reinforcement Learning,15
+Bayesian Networks,10
+Hidden Markov Model,10
+Apriori Algorithm,8
+K Means Clustering,10
+Hierarchical Clustering,10
+DBSCAN,10
+Anomaly Detection,10
+Data Visualization,5
+Python for ML,5
+NumPy Basics,5
+Pandas Basics,5
+Matplotlib Basics,5
+Scikit Learn Basics,8
+Model Deployment,10
+AI Project Lifecycle,5

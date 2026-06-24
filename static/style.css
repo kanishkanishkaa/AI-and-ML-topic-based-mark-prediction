@@ -1,0 +1,185 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial;
+    background:#f4f6f9;
+}
+
+.container{
+    display:flex;
+}
+
+
+.sidebar{
+    width:250px;
+    height:350vh;
+    background:#bcd3e7;
+    padding:20px;
+    color:black;
+}
+
+.sidebar h2{
+    margin-bottom:30px;
+}
+
+.sidebar ul{
+    list-style:none;
+    padding:0;
+}
+
+.sidebar ul li{
+    padding:12px;
+    margin:10px 0;
+    border-radius:8px;
+    cursor:pointer;
+    color:black;
+}
+
+.sidebar ul li:hover{
+    background:#4a7bd1;
+    color:black;
+}
+
+.active{
+    background:#4a7bd1;
+    color:white;
+}
+
+.main{
+    flex:1;
+    padding:40px;
+    text-align:center;
+}
+
+.page{
+    display:none;
+}
+
+.active-page{
+    display:block;
+}
+
+button{
+    padding:10px 30px;
+    border:none;
+    border-radius:8px;
+    background:#4a7bd1;
+    color:white;
+    cursor:pointer;
+    margin-top:20px;
+    margin:20px auto;
+    display:block;
+}
+
+button:hover{
+    background:#4a7bd1;
+}
+
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    margin-top:20px;
+}
+
+label{
+    background:white;
+    padding:10px;
+    border-radius:8px;
+    display:block;
+}
+
+.card{
+    width:60%;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.result-box{
+    width:50%;
+    margin:20px auto;
+    background:#d4edda;
+    padding:20px;
+    border-radius:10px;
+}
+
+
+
+.error{
+    color:red;
+    margin-top:10px;
+}
+
+canvas{
+    width:300px !important;
+    height:300px !important;
+    margin:20px auto;
+}
+
+
+label{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+label:hover{
+    transform:translateY(-3px);
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.sidebar ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.sidebar ul li:hover {
+    background: #fafafa;
+    transform: translateX(5px);
+    transition: 0.3s;
+}
+
+
+.sidebar ul li.active {
+    background: #4a7bd1;
+    color: white;
+}
+
+.sidebar ul li  {
+    color: black;
+}
+
+
+button:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+
+.grid label:hover {
+    transform: scale(1.03);
+    background: #4a7bd1;
+    transition: 0.3s;
+}
+
+i{
+    color:black;
+}
+
+.my-list{
+    list-style-position:inside;
+    padding-left:25px;
+    text-align:left;
+    display:inline-block;
+}
